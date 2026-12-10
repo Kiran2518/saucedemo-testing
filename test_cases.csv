@@ -1,0 +1,31 @@
+ID,Module,Scenario,Precondition,Steps,Expected Result,Actual Result,Status
+TC01,Login,Valid login,On login page,Enter standard_user / secret_sauce; click Login,Products page opens,,Not Run
+TC02,Login,Wrong password,On login page,Enter standard_user and a wrong password; click Login,Error message shown; stays on login page,,Not Run
+TC03,Login,Wrong username,On login page,Enter unknown username and secret_sauce; click Login,Error message shown,,Not Run
+TC04,Login,Empty username,On login page,Leave username empty; click Login,'Username is required' shown,,Not Run
+TC05,Login,Empty password,On login page,Enter username only; click Login,'Password is required' shown,,Not Run
+TC06,Login,Locked user,On login page,Enter locked_out_user / secret_sauce; click Login,Locked out message shown,,Not Run
+TC07,Login,Password masking,On login page,Type in password field,Characters are hidden,,Not Run
+TC08,Login,Direct URL without login,Logged out,Open /inventory.html,Access denied with error message,,Not Run
+TC09,Sorting,Name A to Z,Logged in as standard_user,Select Name (A to Z),Products in ascending name order,,Not Run
+TC10,Sorting,Name Z to A,Logged in as standard_user,Select Name (Z to A),Products in descending name order,,Not Run
+TC11,Sorting,Price low to high,Logged in as standard_user,Select Price (low to high),Prices ascending,,Not Run
+TC12,Sorting,Price high to low,Logged in as standard_user,Select Price (high to low),Prices descending,,Not Run
+TC13,Cart,Add one item,Logged in as standard_user,Click Add to cart on one product,Badge shows 1,,Not Run
+TC14,Cart,Add several items,Logged in as standard_user,Add three products,Badge shows 3,,Not Run
+TC15,Cart,Remove from products page,Logged in; one item in cart,Click Remove on the product,Badge disappears,,Not Run
+TC16,Cart,Remove from cart page,Logged in; one item in cart,Open cart; click Remove,Item removed from list,,Not Run
+TC17,Cart,Cart item details,Logged in; one item in cart,Open cart,Name and price match products page,,Not Run
+TC18,Cart,Cart kept after refresh,Logged in; one item in cart,Refresh page,Item still in cart,,Not Run
+TC19,Cart,Continue shopping,Logged in; one item in cart,Open cart; click Continue Shopping,Products page opens,,Not Run
+TC20,Checkout,Valid checkout,Item in cart; on checkout information page,Fill all fields; Continue; Finish,Order confirmation shown,,Not Run
+TC21,Checkout,Missing first name,Item in cart; on checkout information page,Leave first name empty; Continue,'First Name is required' shown,,Not Run
+TC22,Checkout,Missing last name,Item in cart; on checkout information page,Leave last name empty; Continue,'Last Name is required' shown,,Not Run
+TC23,Checkout,Missing postal code,Item in cart; on checkout information page,Leave postal code empty; Continue,'Postal Code is required' shown,,Not Run
+TC24,Checkout,Price total,Item in cart; on checkout information page,Fill fields; Continue; check totals,Total equals item total plus tax,,Not Run
+TC25,Checkout,Cancel on information page,Item in cart; on checkout information page,Click Cancel,Returns to cart,,Not Run
+TC26,Checkout,Cancel on overview page,Item in cart; on checkout information page,Fill fields; Continue; Cancel,Returns to products; item stays in cart,,Not Run
+TC27,Checkout,Empty cart checkout,Logged in; cart empty,Open cart; click Checkout,Checkout should be blocked,,Not Run
+TC28,Logout,Logout,Logged in as standard_user,Open menu; click Logout,Login page opens,,Not Run
+TC29,Logout,Back button after logout,Just logged out,Press browser Back,Products page not accessible,,Not Run
+TC30,Logout,Login again after logout,Just logged out,Log in with valid details,Products page opens,,Not Run

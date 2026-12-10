@@ -1,15 +1,8 @@
-# SauceDemo Testing
+# pytest cache directory #
 
-Manual and automated tests for the practice site https://www.saucedemo.com
+This directory contains data from the pytest's cache plugin,
+which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
 
-## Contents
-- `manual/test_cases.csv`: 30 test cases (login, sorting, cart, checkout, logout)
-- `manual/defect_report.csv`: defect log
-- `tests/test_smoke.py`: smoke tests with Python, PyTest and Playwright
+**Do not** commit this to version control.
 
-## Run the automated tests
-```
-pip install -r requirements.txt
-playwright install chromium
-pytest -v --headed
-```
+See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.
